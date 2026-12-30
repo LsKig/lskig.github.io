@@ -1,0 +1,24 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Дерево приключения</title>
+    <link rel="stylesheet" href="{{ '/assets/css/adventure.css' | relative_url }}">
+</head>
+
+<body>
+    <header>
+        <h1>Фрактальное дерево приключения</h1>
+        <div class="bar" id="library"></div>
+        <div class="bar" id="tools"></div><small id="save"></small>
+    </header>
+    <main></main><input hidden type="file" accept=".json" id="file">
+    <script src="{{ '/assets/js/adventure.js' | relative_url }}"></script>
+</body>
+
+</html>

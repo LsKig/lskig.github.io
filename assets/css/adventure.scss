@@ -1,0 +1,45 @@
+---
+---
+*{box-sizing:border-box}
+body{margin:auto;background:#191921;color:#eaeaf1;font:16px/1.5 system-ui;color-scheme:dark}
+header,main{padding:14px}
+header,article,details{background:#252531;border-radius:12px}
+h1{font-size:21px;margin:0;color:gold}
+button,input,textarea,select{font:inherit;color:inherit;background:#171721;border:1px solid #505064;border-radius:8px;padding:7px;max-width:100%}
+button,summary{cursor:pointer}
+button:hover,.on,summary{color:gold;border-color:gold}
+button{overflow-wrap:anywhere}
+label,textarea,input:not([type=file]){display:block;width:100%;margin:6px 0}
+textarea{resize:vertical;min-height:76px}
+summary{font-weight:bold}
+small,#save{color:#bbbcd1}
+.bar{display:flex;gap:5px;flex-wrap:wrap;align-items:center;margin:6px 0}
+.split{display:grid;grid-template-columns:30% minmax(0,1fr);gap:14px}
+aside,#edit{max-height:74vh;overflow:auto}
+details,article{margin:9px 0;padding:12px;overflow-wrap:anywhere}
+article{border-left:3px solid var(--c);white-space:pre-wrap}
+.branch{margin-left:10px;border-left:1px solid #505064;padding-left:4px}
+.row{display:flex;margin:4px 0}
+.row button:last-child{flex:1;text-align:left;color:var(--c)}
+.row .on{background:#41414e}
+#map{height:68vh;overflow:auto;cursor:grab;background:radial-gradient(#424253 1px,transparent 1px) 0 0/20px 20px}
+.tree{display:flex;width:max-content;margin:auto}
+.twig{text-align:center;position:relative;padding:20px 6px 0}
+.twig:before,.twig:after{content:'';position:absolute;top:0;left:50%;height:20px;border-left:1px solid #818199}
+.twig:after{left:0;width:100%;border-top:1px solid #818199;border-left:0;pointer-events:none}
+.twig:first-child:after{left:50%;width:50%}
+.twig:last-child:after{width:50%}
+.twig:only-child:after,#forest>.twig:before{display:none}
+.twig>.tree{padding-top:20px;background:linear-gradient(#818199,#818199) center top/1px 20px no-repeat}
+.card{width:205px;margin:auto;padding:9px;background:#292937;border:1px solid var(--c);border-radius:11px;overflow-wrap:anywhere}
+.card b{color:var(--c)}
+@media(max-width:720px){.split{display:block}
+aside{max-height:30vh}
+#edit{max-height:none}
+}
+@media print{header,.bar,button{display:none}
+body,article{color:black;background:white}
+article{break-inside:avoid}
+}
+
+#file[hidden]{display:none!important}
